@@ -1,0 +1,68 @@
+2026-12-05 16:12:02.615 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:02.616 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:02.664 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:04.431 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:04.431 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:04.481 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:27.388 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:27.389 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:27.423 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:27.478 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:29.705 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:29.706 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:29.733 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:29.783 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:34.952 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:34.952 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:34.979 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:36.697 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:36.698 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:36.727 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:59.652 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:59.653 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:59.691 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:12:59.744 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:13:01.939 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:13:01.940 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:13:01.967 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+2026-12-05 16:13:02.016 JukeboxSnapshots[57195:61066324] ERROR: Negative values for setRowHeight: not allowed (0.000)
+SNAPSHOTS: 55 albums, 366 songs
+PICTURE 01-home 1440x900
+PICTURE 02-albums 1440x900
+PICTURE 03-album-up-next 1440x900
+PICTURE 04-now-playing 1440x900
+PICTURE 05-radio 1440x900
+PICTURE 06-artists 1440x900
+PICTURE 07-on-your-hemony 1440x900
+PICTURE 08-search 1440x900
+PICTURE 09-album-versions 1440x900
+PICTURE 10-songs 1440x900
+PICTURE 11-menu-items 1440x900
+PICTURE 12-settings-accounts 560x1000
+PICTURE 13-settings-playback 560x1000
+PICTURE 14-settings-radio 560x1000
+PICTURE 15-settings-library 560x1000
+PICTURE 16-settings-downloads 560x1000
+PICTURE 17-settings-privacy 560x1000
+PICTURE 18-home-hover 1440x900
+PICTURE 19-album-hover 1440x900
+PICTURE light-01-home 1440x900
+PICTURE light-02-albums 1440x900
+PICTURE light-03-album-up-next 1440x900
+PICTURE light-04-now-playing 1440x900
+PICTURE light-05-radio 1440x900
+PICTURE light-06-artists 1440x900
+PICTURE light-07-on-your-hemony 1440x900
+PICTURE light-08-search 1440x900
+PICTURE light-09-album-versions 1440x900
+PICTURE light-10-songs 1440x900
+PICTURE light-11-menu-items 1440x900
+PICTURE light-12-settings-accounts 560x1000
+PICTURE light-13-settings-playback 560x1000
+PICTURE light-14-settings-radio 560x1000
+PICTURE light-15-settings-library 560x1000
+PICTURE light-16-settings-downloads 560x1000
+PICTURE light-17-settings-privacy 560x1000
+PICTURE light-18-home-hover 1440x900
+PICTURE light-19-album-hover 1440x900
+SNAPSHOTS: done in 66 s
